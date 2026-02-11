@@ -14,5 +14,8 @@ coverage.*
 .history/
 /document/
 go.sum
+.env
+openclaw-data/
+openclaw-workspace/
 /examples/sdk/admin_task/
 /examples/config.ini
